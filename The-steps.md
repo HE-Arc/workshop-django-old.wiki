@@ -21,3 +21,15 @@ https://docs.djangoproject.com/fr/2.0/topics/db/models/
 
 Le premier modèle s'appellera `Soldier`. Il est défini par un nom (string), sa force (number) et son âge. Si vous le souhaitez, vous pouvez également permettre de lui attribuer un commentaire (text).
 
+TODO
+create Model definition
+Create superuser account for django admin
+Create data in admin
+Create fixture (see next line)
+
+
+python manage.py dumpdata resistanceapp.Soldier --indent=4 > resistanceapp/fixtures/soldiers.json
+
+delete data
+load fixture
+
