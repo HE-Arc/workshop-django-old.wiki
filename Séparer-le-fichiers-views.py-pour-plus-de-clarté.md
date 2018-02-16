@@ -19,7 +19,7 @@ Pour plus d'infos, demander à Julien ou Yoan, moi je l'ai jamais utilisé
 La recette en gros:
 
 1. Créez un dossier views et supprimer le fichier views.py
-2. Ajoutez un fichier __init__.py pour faire du dossier un "package" python utilisable
+2. Ajoutez un fichier `__init__.py` pour faire du dossier un "package" python utilisable
 3. Créez vos X fichiers views en fonction des X modèles (task_views.py, step_views.py, etc)
 
    Comme ici https://github.com/Ishydo/snapventure/tree/master/snapventure-backend/snapventure/views
@@ -27,3 +27,5 @@ La recette en gros:
 4. Dans les routes, ne pas oublier de faire appel aux fichiers qui sont désormais dans le package `views` et non plus au fichiers views.py (qui n'existe plus)!
    
    Comme ici : https://github.com/Ishydo/snapventure/blob/master/snapventure-backend/snapventure/urls.py
+
+Codez vos views dans le bonheur et la clarté d'un code aéré 😍 
